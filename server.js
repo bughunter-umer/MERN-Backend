@@ -32,6 +32,8 @@ db.sequelize.sync({ force: false }) // set to true to drop and recreate tables
 const userRoutes = require('./routes/user.routes');
 const subjectRoutes = require('./routes/subject.routes');
 const categoryRoutes = require('./routes/category.routes'); 
+const productRoutes = require('./routes/product.routes'); 
+const orderRoutes = require('./routes/order.routes'); 
 
 // Routes
 app.get('/', (req, res) => {
@@ -41,6 +43,8 @@ app.get('/', (req, res) => {
 // Use routes
 app.use('/api/users', userRoutes);
 app.use('/api/categories', categoryRoutes);
+app.use('/api/products', productRoutes);
+app.use('/api/orders', orderRoutes);
 
 
 // Start server
