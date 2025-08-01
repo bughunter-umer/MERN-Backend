@@ -31,6 +31,7 @@ db.sequelize.sync({ force: false }) // set to true to drop and recreate tables
 // Import routes
 const userRoutes = require('./routes/user.routes');
 const subjectRoutes = require('./routes/subject.routes');
+const categoryRoutes = require('./routes/category.routes'); 
 
 // Routes
 app.get('/', (req, res) => {
@@ -39,7 +40,8 @@ app.get('/', (req, res) => {
 
 // Use routes
 app.use('/api/users', userRoutes);
-app.use('/api/subjects', subjectRoutes);
+app.use('/api/categories', categoryRoutes);
+
 
 // Start server
 app.listen(3000, () => {

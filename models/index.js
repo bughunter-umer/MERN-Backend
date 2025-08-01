@@ -20,7 +20,10 @@ db.sequelize = sequelize;
 
 // Import models
 db.User = require('./user.model')(sequelize, DataTypes);
-db.Subject = require('./subject.model')(sequelize, DataTypes);
+db.Category = require('./category.model')(sequelize, DataTypes);
+db.Product = require('./product.model')(sequelize, DataTypes);
+db.Order = require('./order.model')(sequelize, DataTypes);
+db.OrderItem = require('./orderItem.model')(sequelize, DataTypes);
 
 // Optional: Define relationships
 // db.User.hasMany(db.Subject);
